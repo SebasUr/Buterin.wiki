@@ -1,4 +1,4 @@
 Welcome to the Buterin wiki, a NFT Marketplace.
 
 
-1. [Code Style](Hi)
+1. [Code Style](Code Style)
