@@ -12,26 +12,26 @@ The Buterin project is an e-commerce platform dedicated to the buying and sellin
 Project Scope:
 The project will cover the following key aspects:
 
-    - User Registration & Authentication: Secure login and profile management for buyers and sellers.
-    - NFT Listings & Auctions: Users will be able to list NFTs for sale at a fixed price or via auction.
-    - Payment Integration: Support for cryptocurrency transactions to buy and sell NFTs.
-    - Smart Contract Implementation: Automated, decentralized transactions ensuring trust and security.
-    - Search & Filtering System: Users can browse NFTs by category, price, creator, or trending status.
-    - User Dashboard: A personalized space where users can track their purchases, sales, and favorite NFTs.
+- User Registration & Authentication: Secure login and profile management for buyers and sellers.
+- NFT Listings & Auctions: Users will be able to list NFTs for sale at a fixed price or via auction.
+- Payment Integration: Support for cryptocurrency transactions to buy and sell NFTs.
+- Smart Contract Implementation: Automated, decentralized transactions ensuring trust and security.
+- Search & Filtering System: Users can browse NFTs by category, price, creator, or trending status.
+- User Dashboard: A personalized space where users can track their purchases, sales, and favorite NFTs.
 
 Actors Involved:
 
-    1. Buyers: Users interested in purchasing NFTs as investments or collectibles.
-    2. Sellers (Creators/Artists): Digital artists and content creators listing their NFTs for sale.
-    3. Platform Administrators: Responsible for managing the marketplace, handling disputes, and ensuring security.
-    4. Blockchain Network: The decentralized system that verifies and records all transactions securely.
+1. Buyers: Users interested in purchasing NFTs as investments or collectibles.
+2. Sellers (Creators/Artists): Digital artists and content creators listing their NFTs for sale.
+3. Platform Administrators: Responsible for managing the marketplace, handling disputes, and ensuring security.
+4. Blockchain Network: The decentralized system that verifies and records all transactions securely.
 
 Project Benefits:
 
-    * Decentralization & Security: Using blockchain technology to ensure trust, ownership, and fraud prevention.
-    * Empowering Digital Artists: Providing a marketplace for artists to monetize their digital creations.
-    * Transparency & Authenticity: Smart contracts ensure fair transactions without intermediaries.
-    * Global Accessibility: Anyone worldwide can trade NFTs without geographical restrictions.
-    * Investment Opportunities: Users can buy and resell NFTs for potential profit.
+* Decentralization & Security: Using blockchain technology to ensure trust, ownership, and fraud prevention.
+* Empowering Digital Artists: Providing a marketplace for artists to monetize their digital creations.
+* Transparency & Authenticity: Smart contracts ensure fair transactions without intermediaries.
+* Global Accessibility: Anyone worldwide can trade NFTs without geographical restrictions.
+* Investment Opportunities: Users can buy and resell NFTs for potential profit.
 
 The Buterin NFT Marketplace will bridge the gap between digital artists and collectors, offering a seamless and secure platform to engage in the evolving NFT economy. 
