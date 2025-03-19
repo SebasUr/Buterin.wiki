@@ -35,3 +35,12 @@ Project Benefits:
 * Investment Opportunities: Users can buy and resell NFTs for potential profit.
 
 The Buterin NFT Marketplace will bridge the gap between digital artists and collectors, offering a seamless and secure platform to engage in the evolving NFT economy. 
+
+
+Class Diagram
+
+![image](https://github.com/user-attachments/assets/c2cfe7a3-5c09-47df-a97e-937506a10794)
+
+Architecture
+
+![image](https://github.com/user-attachments/assets/229c506b-bc98-4a09-bb54-13f9475b6d11)
