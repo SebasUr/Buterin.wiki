@@ -43,4 +43,5 @@ Class Diagram
 
 Architecture
 
-![image](https://github.com/user-attachments/assets/229c506b-bc98-4a09-bb54-13f9475b6d11)
+![image](https://github.com/user-attachments/assets/e1e2dc6e-3a66-48fb-82cb-653e4579cabf)
+
