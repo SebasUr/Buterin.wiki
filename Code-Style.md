@@ -64,7 +64,7 @@
 
 ---
 
-## ⚛️ Next.js (Frontend - React & TypeScript)
+## ⚛️ Next.js (Frontend - React)
 ### 📁 Project Structure
 ```
 frontend/
