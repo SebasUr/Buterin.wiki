@@ -142,7 +142,7 @@ frontend/
 
 ---
 
-## Backend-Frontend Communication (REST API) 🔗
+## Backend-Frontend Communication (REST API) 
 - The frontend consumes the API at `/api/`.  
 - Use **ApiProxy or SWR** for HTTP requests.  
   ```js
