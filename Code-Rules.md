@@ -1,6 +1,4 @@
-# Code Style Guide
-
-## General Rules
+# General Rules
 - Use **kebab-case** for filenames and directories, except for React components, which should be in **PascalCase**.
 - Use **4 spaces for indentation** in Python and **2 spaces** in JavaScript.
 - Keep lines **under 80 characters** where possible.
