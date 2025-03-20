@@ -8,8 +8,8 @@
 
 ---
 
-## Django (Backend API - Python) 🐍
-### Project Structure 📁
+## Django (Backend API - Python) 
+### Project Structure 
 - Use a **modular structure** with separate apps (`users_app`, `nft_app`, etc.).  
 - Example structure:
   ```
@@ -24,8 +24,8 @@
   ```
 
 ### Python Code
-✔ **Indentation:** 4 spaces (never tabs).  
-✔ **Imports:**  
+1.  **Indentation:** 4 spaces (never tabs).  
+2.  **Imports:**  
   - First **built-in modules**, then **third-party**, then **local**.  
   - If the imports are of the same type, write them in **descending order** 
   - Use absolute imports and avoid `import *`.  
@@ -35,7 +35,7 @@
   from cart_app.serializers import ShoppingCartSerializer  
   from nft_app.models import Nft
   ```  
-✔ **Spacing:**  
+3.  **Spacing:**  
   - Leave **one blank line** between functions and classes.  
   - Avoid unnecessary spaces in lists, tuples, and dictionaries.  
   ```python
@@ -44,17 +44,17 @@
   # Incorrect
   data = { "name" : "Alice" , "age" : 25 }  
   ```  
-✔ **Functions and Classes:**  
+4.  **Functions and Classes:**  
   - Use `snake_case` for functions and variables.  
   - Use `PascalCase` for classes.  
   ```python
   class Nft(models.Model):
       nft_id = models.AutoField(primary_key=True)
   ```  
-✔ **Django Models:** 
+5.  **Django Models:** 
   - Use `ForeignKey` or `OneToOneField` for relationships.  
    
-✔ **Django Views (API - DRF)**  
+6.  **Django Views (API - DRF)**  
   - Prefer **ViewSets and Serializers** over function-based views.  
   ```python
   from rest_framework import viewsets  
@@ -68,8 +68,8 @@
 
 ---
 
-## Next.js (Frontend - React) ⚛️ 
-### Project Structure 📁 
+## Next.js (Frontend - React) 
+### Project Structure 
 ```
 frontend/
    ├── public/
@@ -92,9 +92,9 @@ frontend/
            └── auth.jsx
 ```
 
-### JavaScript Code 📌
-✔ **Indentation:** 2 spaces.  
-✔ **Variables:**  
+### JavaScript Code 
+1.  **Indentation:** 2 spaces.  
+2.  **Variables:**  
   - Use `const` whenever possible.  
   - Use `let` only if the variable changes.  
   - Avoid `var`.  
@@ -102,7 +102,7 @@ frontend/
   const user = "Alice";  
   let balance = 100;  
   ```  
-✔ **Functions:**  
+3.  **Functions:**  
   - Use **arrow functions** (`const functionName = () => {}`) instead of `function` when possible.  
   ```js
   const getNFTs = async () => {  
@@ -110,7 +110,7 @@ frontend/
       return response.json();  
   };
   ```  
-✔ **React Components:**  
+4.  **React Components:**  
   - Use **PascalCase** for component names.  
   - Avoid unnecessary logic inside `useEffect()`.  
   ```jsx
@@ -124,16 +124,16 @@ frontend/
   };  
   export default NFTCard;
   ```
-✔ **State Management:**  
+5.  **State Management:**  
   - Use **`useState`** for simple states.  
   ```jsx
   const [search, setSearch] = useState("");  
   ```
-✔ **Routing in Next.js:**  
+6.  **Routing in Next.js:**  
   - Use `app/api/` for API handling and remember to use proxy.jsx.  
   - Avoid creating components directly into `app/` (move them to `app/components/`).
    
-✔ **Styling**  
+7.  **Styling**  
   - Prefer **Tailwind** classes over CSS files.  
   - Use `className` instead of inline styles.  
   ```jsx
