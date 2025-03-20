@@ -5,8 +5,8 @@
 
 ---
 
-## 🐍 Django (Backend API - Python)
-### 📁 Project Structure
+## Django (Backend API - Python) 🐍
+### Project Structure 📁
 - Use a **modular structure** with separate apps (`users_app`, `nft_app`, etc.).  
 - Example structure:
   ```
@@ -64,8 +64,8 @@
 
 ---
 
-## ⚛️ Next.js (Frontend - React)
-### 📁 Project Structure
+## Next.js (Frontend - React) ⚛️ 
+### Project Structure 📁 
 ```
 frontend/
    ├── public/
@@ -88,7 +88,7 @@ frontend/
            └── auth.jsx
 ```
 
-### 📌 JavaScript Code (ESLint + Prettier)
+### JavaScript Code 📌
 ✔ **Indentation:** 2 spaces.  
 ✔ **Variables:**  
   - Use `const` whenever possible.  
@@ -128,8 +128,9 @@ frontend/
 ✔ **Routing in Next.js:**  
   - Use `app/api/` for API handling and remember to use proxy.jsx.  
   - Avoid creating components directly into `app/` (move them to `app/components/`).
-✔ **Styling (Tailwind CSS recommended)**  
-  - Prefer Tailwind classes over CSS files.  
+   
+✔ **Styling**  
+  - Prefer **Tailwind** classes over CSS files.  
   - Use `className` instead of inline styles.  
   ```jsx
   <div className="bg-gray-100 p-4 rounded-md shadow-md">  
@@ -137,7 +138,7 @@ frontend/
 
 ---
 
-## 🔗 Backend-Frontend Communication (REST API)
+## Backend-Frontend Communication (REST API) 🔗
 - The frontend consumes the API at `/api/`.  
 - Use **ApiProxy or SWR** for HTTP requests.  
   ```js
@@ -154,7 +155,7 @@ frontend/
 
 ---
 
-## ✅ Final Best Practices
+## Final Best Practices
 🔹 Use **.env** files instead of hardcoding credentials.  
 🔹 Add comments **only if truly necessary**.  
 🔹 **Test your code before pushing**
