@@ -50,6 +50,7 @@
   ```  
 ✔ **Django Models:** 
   - Use `ForeignKey` or `OneToOneField` for relationships.  
+   
 ✔ **Django Views (API - DRF)**  
   - Prefer **ViewSets and Serializers** over function-based views.  
   ```python
