@@ -2,6 +2,9 @@
 - Use **English** for variable names, functions, and comments.  
 - Follow the **DRY (Don't Repeat Yourself)** principle.  
 - Use **descriptive names** and avoid unnecessary abbreviations.  
+- Use **.env** files instead of hardcoding credentials.  
+- Add comments **only if truly necessary**.  
+- **Test your code before pushing**
 
 ---
 
@@ -153,10 +156,3 @@ frontend/
     return response;  
   };
   ```
-
----
-
-## Final Best Practices
-🔹 Use **.env** files instead of hardcoding credentials.  
-🔹 Add comments **only if truly necessary**.  
-🔹 **Test your code before pushing**
