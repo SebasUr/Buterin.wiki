@@ -87,4 +87,4 @@ frontend/
 - Use **React hooks** (`useState`, `useEffect`, etc.) where applicable.
 - Prefer **server-side rendering (SSR) or static site generation (SSG)** when beneficial.
 - API requests should be handled inside `api/` using a proxy pattern.
-- **Avoid inline styles**, use CSS modules or Tailwind.
+- **Avoid inline styles**, use CSS modules or Tailwind (Preferably use Tailwind).
