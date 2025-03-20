@@ -1,5 +1,5 @@
 # General
-- Use **English** for variable names, functions, and comments.  
+- Use **English** for files, variable names, functions, and comments.  
 - Follow the **DRY (Don't Repeat Yourself)** principle.  
 - Use **descriptive names** and avoid unnecessary abbreviations.  
 - Use **.env** files instead of hardcoding credentials.  
